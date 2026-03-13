@@ -1,11 +1,3 @@
-<!-- 
-  GITHUB PROFILE README — Draft for Jthora/Jthora repo
-  
-  To deploy: Create a repo called "Jthora" on GitHub (if it doesn't exist),
-  then paste this content as the README.md in that repo. GitHub automatically
-  displays this on your profile page at github.com/Jthora.
--->
-
 # Jono Tho'ra
 
 **Sovereign Technology Architect & Universal Language Researcher**  
